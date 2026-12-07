@@ -4,6 +4,7 @@
 startup_mode = "Maximized"
 decorations = "none"
 padding = {x=2, y=42 }
+opacity = 0.97
 
 [font]
 size = 13
